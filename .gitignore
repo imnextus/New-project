@@ -1,0 +1,23 @@
+.DS_Store
+
+# Xcode local state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager local state
+.build/
+.swiftpm/
+
+# App archives and exported builds
+*.xcarchive
+*.ipa
+*.dSYM
+*.xcresult
+
+# Credentials and local environment files
+.env
+.env.*
+*.mobileprovision
+*.p8

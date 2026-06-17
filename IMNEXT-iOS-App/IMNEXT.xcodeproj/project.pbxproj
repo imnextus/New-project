@@ -1,0 +1,669 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A2B3C4D5E6F700000000001 /* IMNextApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000011 /* IMNextApp.swift */; };
+		1A2B3C4D5E6F700000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000014 /* Assets.xcassets */; };
+		1A2B3C4D5E6F700000000201 /* Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000301 /* Client.swift */; };
+		1A2B3C4D5E6F700000000202 /* ClientFormViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000302 /* ClientFormViewModel.swift */; };
+		1A2B3C4D5E6F700000000203 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000303 /* ContentView.swift */; };
+		1A2B3C4D5E6F700000000204 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000304 /* DashboardView.swift */; };
+		1A2B3C4D5E6F700000000205 /* ClientListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000305 /* ClientListView.swift */; };
+		1A2B3C4D5E6F700000000206 /* ClientFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000306 /* ClientFormView.swift */; };
+		1A2B3C4D5E6F700000000207 /* ClientRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000307 /* ClientRowView.swift */; };
+		1A2B3C4D5E6F700000000208 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000308 /* TasksView.swift */; };
+		1A2B3C4D5E6F700000000209 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000309 /* JournalView.swift */; };
+		1A2B3C4D5E6F70000000020A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030A /* SettingsView.swift */; };
+		1A2B3C4D5E6F70000000020B /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030B /* EmptyStateView.swift */; };
+		1A2B3C4D5E6F70000000020C /* SmartHomeDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030C /* SmartHomeDevice.swift */; };
+		1A2B3C4D5E6F70000000020D /* ClientDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030D /* ClientDetailView.swift */; };
+		1A2B3C4D5E6F70000000020E /* IMNEXTTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030E /* IMNEXTTheme.swift */; };
+		1A2B3C4D5E6F70000000020F /* InstallerSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F70000000030F /* InstallerSetupView.swift */; };
+		1A2B3C4D5E6F700000000210 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000310 /* TaskItem.swift */; };
+		1A2B3C4D5E6F700000000211 /* StaffMember.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000311 /* StaffMember.swift */; };
+		1A2B3C4D5E6F700000000212 /* StaffListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000312 /* StaffListView.swift */; };
+		1A2B3C4D5E6F700000000213 /* GoalItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000313 /* GoalItem.swift */; };
+		1A2B3C4D5E6F700000000214 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000314 /* GoalsView.swift */; };
+		1A2B3C4D5E6F700000000215 /* HomeKitSetupManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000315 /* HomeKitSetupManager.swift */; };
+		1A2B3C4D5E6F700000000216 /* HomeKitSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000316 /* HomeKitSetupView.swift */; };
+		1A2B3C4D5E6F700000000217 /* NetworkAccessoryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000317 /* NetworkAccessoryScanner.swift */; };
+		1A2B3C4D5E6F700000000218 /* TestInstallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000318 /* TestInstallView.swift */; };
+		31E600012FE00000002ACE9F /* AppleSignInManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E600112FE00000002ACE9F /* AppleSignInManager.swift */; };
+		31E600022FE00000002ACE9F /* AppleSignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E600122FE00000002ACE9F /* AppleSignUpView.swift */; };
+		31E500012FD80000002ACE9F /* HomeTroubleshootingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E500112FD80000002ACE9F /* HomeTroubleshootingManager.swift */; };
+		31E500022FD80000002ACE9F /* TroubleshootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E500122FD80000002ACE9F /* TroubleshootView.swift */; };
+		31E700012FE10000002ACE9F /* IMNEXTMobileAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E700112FE10000002ACE9F /* IMNEXTMobileAPI.swift */; };
+		31E700022FE10000002ACE9F /* IMNEXTSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E700122FE10000002ACE9F /* IMNEXTSessionStore.swift */; };
+		31E700032FE10000002ACE9F /* LivePortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E700132FE10000002ACE9F /* LivePortalView.swift */; };
+		31E800012FE20000002ACE9F /* IMNEXTAdminAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E800112FE20000002ACE9F /* IMNEXTAdminAPI.swift */; };
+		31E800022FE20000002ACE9F /* AdminPortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E800122FE20000002ACE9F /* AdminPortalView.swift */; };
+		31E300012FD40000002ACE9F /* LiDARScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300112FD40000002ACE9F /* LiDARScan.swift */; };
+		31E300022FD40000002ACE9F /* LiDARProductCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300122FD40000002ACE9F /* LiDARProductCatalog.swift */; };
+			31E300032FD40000002ACE9F /* RoomCaptureContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300132FD40000002ACE9F /* RoomCaptureContainer.swift */; };
+			31E300042FD40000002ACE9F /* ProductPlacementARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300142FD40000002ACE9F /* ProductPlacementARView.swift */; };
+			31E300052FD40000002ACE9F /* LiDARScansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300152FD40000002ACE9F /* LiDARScansView.swift */; };
+			31E300062FD40000002ACE9F /* LiDARFloorPlanLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300162FD40000002ACE9F /* LiDARFloorPlanLayout.swift */; };
+			31E300072FD40000002ACE9F /* LiDARFloorPlanMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E300172FD40000002ACE9F /* LiDARFloorPlanMapView.swift */; };
+			31E2298C2FD28C60002ACE9F /* LaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E2298B2FD28C60002ACE9F /* LaunchScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A2B3C4D5E6F700000000010 /* IMNEXT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IMNEXT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A2B3C4D5E6F700000000011 /* IMNextApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMNextApp.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000015 /* IMNEXT.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IMNEXT.entitlements; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000301 /* Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Client.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000302 /* ClientFormViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientFormViewModel.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000303 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000304 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000305 /* ClientListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientListView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000306 /* ClientFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientFormView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000307 /* ClientRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientRowView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000308 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000309 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030B /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030C /* SmartHomeDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeDevice.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030D /* ClientDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientDetailView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030E /* IMNEXTTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMNEXTTheme.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F70000000030F /* InstallerSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallerSetupView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000310 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000311 /* StaffMember.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaffMember.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000312 /* StaffListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaffListView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000313 /* GoalItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalItem.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000314 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000315 /* HomeKitSetupManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeKitSetupManager.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000316 /* HomeKitSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeKitSetupView.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000317 /* NetworkAccessoryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkAccessoryScanner.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000318 /* TestInstallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestInstallView.swift; sourceTree = "<group>"; };
+		31E600112FE00000002ACE9F /* AppleSignInManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInManager.swift; sourceTree = "<group>"; };
+		31E600122FE00000002ACE9F /* AppleSignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignUpView.swift; sourceTree = "<group>"; };
+		31E500112FD80000002ACE9F /* HomeTroubleshootingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTroubleshootingManager.swift; sourceTree = "<group>"; };
+		31E500122FD80000002ACE9F /* TroubleshootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroubleshootView.swift; sourceTree = "<group>"; };
+		31E700112FE10000002ACE9F /* IMNEXTMobileAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMNEXTMobileAPI.swift; sourceTree = "<group>"; };
+		31E700122FE10000002ACE9F /* IMNEXTSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMNEXTSessionStore.swift; sourceTree = "<group>"; };
+		31E700132FE10000002ACE9F /* LivePortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePortalView.swift; sourceTree = "<group>"; };
+		31E800112FE20000002ACE9F /* IMNEXTAdminAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMNEXTAdminAPI.swift; sourceTree = "<group>"; };
+		31E800122FE20000002ACE9F /* AdminPortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminPortalView.swift; sourceTree = "<group>"; };
+		31E300112FD40000002ACE9F /* LiDARScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARScan.swift; sourceTree = "<group>"; };
+		31E300122FD40000002ACE9F /* LiDARProductCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARProductCatalog.swift; sourceTree = "<group>"; };
+			31E300132FD40000002ACE9F /* RoomCaptureContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomCaptureContainer.swift; sourceTree = "<group>"; };
+			31E300142FD40000002ACE9F /* ProductPlacementARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductPlacementARView.swift; sourceTree = "<group>"; };
+			31E300152FD40000002ACE9F /* LiDARScansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARScansView.swift; sourceTree = "<group>"; };
+			31E300162FD40000002ACE9F /* LiDARFloorPlanLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARFloorPlanLayout.swift; sourceTree = "<group>"; };
+			31E300172FD40000002ACE9F /* LiDARFloorPlanMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARFloorPlanMapView.swift; sourceTree = "<group>"; };
+			31E2298B2FD28C60002ACE9F /* LaunchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A2B3C4D5E6F700000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A2B3C4D5E6F700000000030 = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000040 /* IMNEXT */,
+				1A2B3C4D5E6F700000000031 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000031 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000010 /* IMNEXT.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000040 /* IMNEXT */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000011 /* IMNextApp.swift */,
+				1A2B3C4D5E6F700000000303 /* ContentView.swift */,
+				1A2B3C4D5E6F700000000401 /* Models */,
+				1A2B3C4D5E6F700000000402 /* ViewModels */,
+				31E700402FE10000002ACE9F /* Services */,
+				1A2B3C4D5E6F700000000403 /* Views */,
+				1A2B3C4D5E6F700000000013 /* Info.plist */,
+				1A2B3C4D5E6F700000000015 /* IMNEXT.entitlements */,
+				1A2B3C4D5E6F700000000014 /* Assets.xcassets */,
+				31E2298B2FD28C60002ACE9F /* LaunchScreen.swift */,
+			);
+			path = IMNEXT;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000401 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000301 /* Client.swift */,
+				1A2B3C4D5E6F70000000030C /* SmartHomeDevice.swift */,
+				1A2B3C4D5E6F700000000311 /* StaffMember.swift */,
+				1A2B3C4D5E6F700000000310 /* TaskItem.swift */,
+				1A2B3C4D5E6F700000000313 /* GoalItem.swift */,
+				31E300112FD40000002ACE9F /* LiDARScan.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000402 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000302 /* ClientFormViewModel.swift */,
+				1A2B3C4D5E6F700000000315 /* HomeKitSetupManager.swift */,
+				31E600112FE00000002ACE9F /* AppleSignInManager.swift */,
+				1A2B3C4D5E6F700000000317 /* NetworkAccessoryScanner.swift */,
+				31E500112FD80000002ACE9F /* HomeTroubleshootingManager.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000403 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				31E800202FE20000002ACE9F /* Admin */,
+				31E600202FE00000002ACE9F /* Authentication */,
+				1A2B3C4D5E6F700000000404 /* Dashboard */,
+				1A2B3C4D5E6F700000000405 /* Clients */,
+				1A2B3C4D5E6F70000000040B /* Staff */,
+				1A2B3C4D5E6F70000000040A /* Installers */,
+				1A2B3C4D5E6F70000000040E /* TestInstall */,
+				31E500202FD80000002ACE9F /* Troubleshoot */,
+				31E300202FD40000002ACE9F /* LiDAR */,
+				1A2B3C4D5E6F70000000040D /* HomeKit */,
+				1A2B3C4D5E6F700000000406 /* Tasks */,
+				1A2B3C4D5E6F70000000040C /* Goals */,
+				1A2B3C4D5E6F700000000407 /* Journal */,
+				1A2B3C4D5E6F700000000408 /* Settings */,
+				1A2B3C4D5E6F700000000409 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		31E600202FE00000002ACE9F /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				31E600122FE00000002ACE9F /* AppleSignUpView.swift */,
+				31E700132FE10000002ACE9F /* LivePortalView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		31E700402FE10000002ACE9F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				31E700112FE10000002ACE9F /* IMNEXTMobileAPI.swift */,
+				31E700122FE10000002ACE9F /* IMNEXTSessionStore.swift */,
+				31E800112FE20000002ACE9F /* IMNEXTAdminAPI.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		31E800202FE20000002ACE9F /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				31E800122FE20000002ACE9F /* AdminPortalView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000404 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000304 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000405 /* Clients */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000305 /* ClientListView.swift */,
+				1A2B3C4D5E6F70000000030D /* ClientDetailView.swift */,
+				1A2B3C4D5E6F700000000306 /* ClientFormView.swift */,
+				1A2B3C4D5E6F700000000307 /* ClientRowView.swift */,
+			);
+			path = Clients;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000406 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000308 /* TasksView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000407 /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000309 /* JournalView.swift */,
+			);
+			path = Journal;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000408 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F70000000030A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F700000000409 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F70000000030B /* EmptyStateView.swift */,
+				1A2B3C4D5E6F70000000030E /* IMNEXTTheme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F70000000040A /* Installers */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F70000000030F /* InstallerSetupView.swift */,
+			);
+			path = Installers;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F70000000040B /* Staff */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000312 /* StaffListView.swift */,
+			);
+			path = Staff;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F70000000040C /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000314 /* GoalsView.swift */,
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F70000000040D /* HomeKit */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000316 /* HomeKitSetupView.swift */,
+			);
+			path = HomeKit;
+			sourceTree = "<group>";
+		};
+		1A2B3C4D5E6F70000000040E /* TestInstall */ = {
+			isa = PBXGroup;
+			children = (
+				1A2B3C4D5E6F700000000318 /* TestInstallView.swift */,
+			);
+			path = TestInstall;
+			sourceTree = "<group>";
+		};
+		31E500202FD80000002ACE9F /* Troubleshoot */ = {
+			isa = PBXGroup;
+			children = (
+				31E500122FD80000002ACE9F /* TroubleshootView.swift */,
+			);
+			path = Troubleshoot;
+			sourceTree = "<group>";
+		};
+			31E300202FD40000002ACE9F /* LiDAR */ = {
+				isa = PBXGroup;
+				children = (
+					31E300152FD40000002ACE9F /* LiDARScansView.swift */,
+					31E300162FD40000002ACE9F /* LiDARFloorPlanLayout.swift */,
+					31E300172FD40000002ACE9F /* LiDARFloorPlanMapView.swift */,
+					31E300122FD40000002ACE9F /* LiDARProductCatalog.swift */,
+					31E300132FD40000002ACE9F /* RoomCaptureContainer.swift */,
+					31E300142FD40000002ACE9F /* ProductPlacementARView.swift */,
+			);
+			path = LiDAR;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A2B3C4D5E6F700000000050 /* IMNEXT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A2B3C4D5E6F700000000060 /* Build configuration list for PBXNativeTarget "IMNEXT" */;
+			buildPhases = (
+				1A2B3C4D5E6F700000000070 /* Sources */,
+				1A2B3C4D5E6F700000000020 /* Frameworks */,
+				1A2B3C4D5E6F700000000080 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IMNEXT;
+			productName = IMNEXT;
+			productReference = 1A2B3C4D5E6F700000000010 /* IMNEXT.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A2B3C4D5E6F700000000090 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					1A2B3C4D5E6F700000000050 = {
+						CreatedOnToolsVersion = 26.4.1;
+						SystemCapabilities = {
+							com.apple.HomeKit = {
+								enabled = 1;
+							};
+							com.apple.HotspotConfiguration = {
+								enabled = 1;
+							};
+							com.apple.SignInWithApple = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 1A2B3C4D5E6F700000000100 /* Build configuration list for PBXProject "IMNEXT" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A2B3C4D5E6F700000000030;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = 1A2B3C4D5E6F700000000031 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A2B3C4D5E6F700000000050 /* IMNEXT */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A2B3C4D5E6F700000000080 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A2B3C4D5E6F700000000003 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A2B3C4D5E6F700000000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31E2298C2FD28C60002ACE9F /* LaunchScreen.swift in Sources */,
+				1A2B3C4D5E6F700000000001 /* IMNextApp.swift in Sources */,
+				1A2B3C4D5E6F700000000201 /* Client.swift in Sources */,
+				1A2B3C4D5E6F70000000020C /* SmartHomeDevice.swift in Sources */,
+				1A2B3C4D5E6F700000000210 /* TaskItem.swift in Sources */,
+				1A2B3C4D5E6F700000000213 /* GoalItem.swift in Sources */,
+				1A2B3C4D5E6F700000000211 /* StaffMember.swift in Sources */,
+				31E300012FD40000002ACE9F /* LiDARScan.swift in Sources */,
+				1A2B3C4D5E6F700000000202 /* ClientFormViewModel.swift in Sources */,
+				1A2B3C4D5E6F700000000215 /* HomeKitSetupManager.swift in Sources */,
+				31E600012FE00000002ACE9F /* AppleSignInManager.swift in Sources */,
+				31E700012FE10000002ACE9F /* IMNEXTMobileAPI.swift in Sources */,
+				31E700022FE10000002ACE9F /* IMNEXTSessionStore.swift in Sources */,
+				31E800012FE20000002ACE9F /* IMNEXTAdminAPI.swift in Sources */,
+				1A2B3C4D5E6F700000000217 /* NetworkAccessoryScanner.swift in Sources */,
+				31E500012FD80000002ACE9F /* HomeTroubleshootingManager.swift in Sources */,
+				1A2B3C4D5E6F700000000203 /* ContentView.swift in Sources */,
+				1A2B3C4D5E6F700000000204 /* DashboardView.swift in Sources */,
+				1A2B3C4D5E6F700000000205 /* ClientListView.swift in Sources */,
+				1A2B3C4D5E6F70000000020D /* ClientDetailView.swift in Sources */,
+				1A2B3C4D5E6F70000000020F /* InstallerSetupView.swift in Sources */,
+				1A2B3C4D5E6F700000000218 /* TestInstallView.swift in Sources */,
+					31E500022FD80000002ACE9F /* TroubleshootView.swift in Sources */,
+					31E300052FD40000002ACE9F /* LiDARScansView.swift in Sources */,
+					31E300062FD40000002ACE9F /* LiDARFloorPlanLayout.swift in Sources */,
+					31E300072FD40000002ACE9F /* LiDARFloorPlanMapView.swift in Sources */,
+					31E600022FE00000002ACE9F /* AppleSignUpView.swift in Sources */,
+					31E700032FE10000002ACE9F /* LivePortalView.swift in Sources */,
+					31E800022FE20000002ACE9F /* AdminPortalView.swift in Sources */,
+					31E300022FD40000002ACE9F /* LiDARProductCatalog.swift in Sources */,
+				31E300032FD40000002ACE9F /* RoomCaptureContainer.swift in Sources */,
+				31E300042FD40000002ACE9F /* ProductPlacementARView.swift in Sources */,
+				1A2B3C4D5E6F700000000216 /* HomeKitSetupView.swift in Sources */,
+				1A2B3C4D5E6F700000000206 /* ClientFormView.swift in Sources */,
+				1A2B3C4D5E6F700000000207 /* ClientRowView.swift in Sources */,
+				1A2B3C4D5E6F700000000208 /* TasksView.swift in Sources */,
+				1A2B3C4D5E6F700000000214 /* GoalsView.swift in Sources */,
+				1A2B3C4D5E6F700000000209 /* JournalView.swift in Sources */,
+				1A2B3C4D5E6F70000000020A /* SettingsView.swift in Sources */,
+				1A2B3C4D5E6F700000000212 /* StaffListView.swift in Sources */,
+				1A2B3C4D5E6F70000000020B /* EmptyStateView.swift in Sources */,
+				1A2B3C4D5E6F70000000020E /* IMNEXTTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A2B3C4D5E6F700000000101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5JWT649CRK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A2B3C4D5E6F700000000102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5JWT649CRK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1A2B3C4D5E6F700000000111 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IMNEXT/IMNEXT.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 202606170920;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IMNEXT/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "IMNEXT Smart Home";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonathanosuna.IMNext;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1A2B3C4D5E6F700000000112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IMNEXT/IMNEXT.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 202606170920;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IMNEXT/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "IMNEXT Smart Home";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jonathanosuna.IMNext;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A2B3C4D5E6F700000000060 /* Build configuration list for PBXNativeTarget "IMNEXT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A2B3C4D5E6F700000000111 /* Debug */,
+				1A2B3C4D5E6F700000000112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A2B3C4D5E6F700000000100 /* Build configuration list for PBXProject "IMNEXT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A2B3C4D5E6F700000000101 /* Debug */,
+				1A2B3C4D5E6F700000000102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A2B3C4D5E6F700000000090 /* Project object */;
+}

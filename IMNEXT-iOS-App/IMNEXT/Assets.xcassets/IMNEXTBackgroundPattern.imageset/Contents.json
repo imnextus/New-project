@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "imnext-background-pattern.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
